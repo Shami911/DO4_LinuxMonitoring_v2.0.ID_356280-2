@@ -1,27 +1,52 @@
-== Запуск скрипта: Sat 18 Oct 2025 03:54:38 PM UTC == 
-DIR | aaabbcczz__251018 | Sat 18 Oct 2025 03:54:38 PM UTC
-FILE | ../test_part01//aaabbcczz__251018/aaazz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-FILE | ../test_part01//aaabbcczz__251018/aaazzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-FILE | ../test_part01//aaabbcczz__251018/aaaazzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-FILE | ../test_part01//aaabbcczz__251018/aaaazzzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-DIR | aaabbbcczz__251018 | Sat 18 Oct 2025 03:54:38 PM UTC
-FILE | ../test_part01//aaabbbcczz__251018/aaaaazzzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-FILE | ../test_part01//aaabbbcczz__251018/aaaaazzzzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-FILE | ../test_part01//aaabbbcczz__251018/aaaaaazzzzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-FILE | ../test_part01//aaabbbcczz__251018/aaaaaazzzzzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-DIR | aaabbbccczz__251018 | Sat 18 Oct 2025 03:54:38 PM UTC
-FILE | ../test_part01//aaabbbccczz__251018/aaaaaaazzzzzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-FILE | ../test_part01//aaabbbccczz__251018/aaaaaaazzzzzzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-FILE | ../test_part01//aaabbbccczz__251018/aaaaaaaazzzzzzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-FILE | ../test_part01//aaabbbccczz__251018/aaaaaaaazzzzzzzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-DIR | aaabbbccczzz__251018 | Sat 18 Oct 2025 03:54:38 PM UTC
-FILE | ../test_part01//aaabbbccczzz__251018/aaaaaaaaazzzzzzzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-FILE | ../test_part01//aaabbbccczzz__251018/aaaaaaaaazzzzzzzzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-FILE | ../test_part01//aaabbbccczzz__251018/aaaaaaaaaazzzzzzzzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-FILE | ../test_part01//aaabbbccczzz__251018/aaaaaaaaaazzzzzzzzzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-DIR | aaaabbbccczzz__251018 | Sat 18 Oct 2025 03:54:38 PM UTC
-FILE | ../test_part01//aaaabbbccczzz__251018/aaaaaaaaaaazzzzzzzzzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-FILE | ../test_part01//aaaabbbccczzz__251018/aaaaaaaaaaazzzzzzzzzzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-FILE | ../test_part01//aaaabbbccczzz__251018/aaaaaaaaaaaazzzzzzzzzzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-FILE | ../test_part01//aaaabbbccczzz__251018/aaaaaaaaaaaazzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 03:54:38 PM UTC | size=9K
-== Конец скрипта: Sat 18 Oct 2025 03:54:38 PM UTC == 
+== Запуск скрипта: Sat 18 Oct 2025 05:54:28 PM UTC == 
+DIR | aaabbzz__251018 | Sat 18 Oct 2025 05:54:28 PM UTC
+FILE | ../test_part01//aaabbzz__251018/aaazz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaabbzz__251018/aaazzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaabbzz__251018/aaaazzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaabbzz__251018/aaaazzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+DIR | aaabbbzz__251018 | Sat 18 Oct 2025 05:54:28 PM UTC
+FILE | ../test_part01//aaabbbzz__251018/aaaaazzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaabbbzz__251018/aaaaazzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaabbbzz__251018/aaaaaazzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaabbbzz__251018/aaaaaazzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+DIR | aaabbbzzz__251018 | Sat 18 Oct 2025 05:54:28 PM UTC
+FILE | ../test_part01//aaabbbzzz__251018/aaaaaaazzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaabbbzzz__251018/aaaaaaazzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaabbbzzz__251018/aaaaaaaazzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaabbbzzz__251018/aaaaaaaazzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+DIR | aaaabbbzzz__251018 | Sat 18 Oct 2025 05:54:28 PM UTC
+FILE | ../test_part01//aaaabbbzzz__251018/aaaaaaaaazzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaabbbzzz__251018/aaaaaaaaazzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaabbbzzz__251018/aaaaaaaaaazzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaabbbzzz__251018/aaaaaaaaaazzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+DIR | aaaabbbbzzz__251018 | Sat 18 Oct 2025 05:54:28 PM UTC
+FILE | ../test_part01//aaaabbbbzzz__251018/aaaaaaaaaaazzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaabbbbzzz__251018/aaaaaaaaaaazzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaabbbbzzz__251018/aaaaaaaaaaaazzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaabbbbzzz__251018/aaaaaaaaaaaazzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+DIR | aaaabbbbzzzz__251018 | Sat 18 Oct 2025 05:54:28 PM UTC
+FILE | ../test_part01//aaaabbbbzzzz__251018/aaaaaaaaaaaaazzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaabbbbzzzz__251018/aaaaaaaaaaaaazzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaabbbbzzzz__251018/aaaaaaaaaaaaaazzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaabbbbzzzz__251018/aaaaaaaaaaaaaazzzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+DIR | aaaaabbbbzzzz__251018 | Sat 18 Oct 2025 05:54:28 PM UTC
+FILE | ../test_part01//aaaaabbbbzzzz__251018/aaaaaaaaaaaaaaazzzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaaabbbbzzzz__251018/aaaaaaaaaaaaaaazzzzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaaabbbbzzzz__251018/aaaaaaaaaaaaaaaazzzzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaaabbbbzzzz__251018/aaaaaaaaaaaaaaaazzzzzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+DIR | aaaaabbbbbzzzz__251018 | Sat 18 Oct 2025 05:54:28 PM UTC
+FILE | ../test_part01//aaaaabbbbbzzzz__251018/aaaaaaaaaaaaaaaaazzzzzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaaabbbbbzzzz__251018/aaaaaaaaaaaaaaaaazzzzzzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaaabbbbbzzzz__251018/aaaaaaaaaaaaaaaaaazzzzzzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaaabbbbbzzzz__251018/aaaaaaaaaaaaaaaaaazzzzzzzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+DIR | aaaaabbbbbzzzzz__251018 | Sat 18 Oct 2025 05:54:28 PM UTC
+FILE | ../test_part01//aaaaabbbbbzzzzz__251018/aaaaaaaaaaaaaaaaaaazzzzzzzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaaabbbbbzzzzz__251018/aaaaaaaaaaaaaaaaaaazzzzzzzzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaaabbbbbzzzzz__251018/aaaaaaaaaaaaaaaaaaaazzzzzzzzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaaabbbbbzzzzz__251018/aaaaaaaaaaaaaaaaaaaazzzzzzzzzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+DIR | aaaaaabbbbbzzzzz__251018 | Sat 18 Oct 2025 05:54:28 PM UTC
+FILE | ../test_part01//aaaaaabbbbbzzzzz__251018/aaaaaaaaaaaaaaaaaaaaazzzzzzzzzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaaaabbbbbzzzzz__251018/aaaaaaaaaaaaaaaaaaaaazzzzzzzzzzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaaaabbbbbzzzzz__251018/aaaaaaaaaaaaaaaaaaaaaazzzzzzzzzzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+FILE | ../test_part01//aaaaaabbbbbzzzzz__251018/aaaaaaaaaaaaaaaaaaaaaazzzzzzzzzzzzzzzzzzzzzz__251018.az | Sat 18 Oct 2025 05:54:28 PM UTC | size=9K
+== Конец скрипта: Sat 18 Oct 2025 05:54:28 PM UTC == 
