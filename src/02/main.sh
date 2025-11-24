@@ -34,6 +34,9 @@ num=${file_size%Mb}
 (( num >= 1 && num <= 100 )) || { echo "Error: file size must be between 1 and 100Mb "; exit 1; }
 
 
+
+
+
 unique=""
 for (( i=0; i<${#folder_name}; i++ )); do 
     ch=${folder_name:$i:1}
@@ -50,6 +53,9 @@ if (( ${#unique} == 1 )); then
     unique="${folder_name}${folder_name}"
 fi
 
+
+
+ 
 
 date_part="$(date +_%y%m%d)"
 log_file="/home/d4/DO4_LinuxMonitoring_v2.0.ID_356280-2/src/test_part02/creation_log.txt"
